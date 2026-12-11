@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you reference this simulated POC or report, please cite it using the metadata below."
+title: "Cryogenic 50.0-Ohm Passive Advanced-Material Coaxial Waveguide POC (Case Study #5)"
+type: software
+authors:
+  - family-names: Singh
+    given-names: Abhishek
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+    email: abhishek1033@gmail.com
+repository-code: "https://github.com/Abhishek1033ubuntu/cryo-coax-passive-waveguide-poc"
+year: 2026
+license: MIT
+abstract: "Research-based simulated Proof of Concept (POC) evaluating a 50.0-Ohm passive advanced-material coaxial microwave waveguide across 4-18 GHz."
