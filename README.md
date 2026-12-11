@@ -49,7 +49,7 @@ The objective of **Case Study #5** is to design and evaluate a **50.0-Ohm-matche
 
 ## 3. Three Possible Outcome & Challenge Mitigation Scenarios
 
-![Cryogenic Microwave Signal Architectures Comparison](assets/docs/fig2_cryo_signal_architectures_comparison.png)
+![Cryogenic Microwave Signal Architectures Comparison](docs/assets/fig2_cryo_signal_architectures_comparison.png)
 *Figure 2: Architectural comparison across temperature stages contrasting the passive 50.0-Ohm coaxial baseline (zero active phase-drift loop), an active RF mesh neutralizer (sensitive to phase/delay drift), and an optical link with a 4 K O/E co-processor (where optical fiber EM crosstalk is N/A and post-O/E electrical/co-processor noise is tracked separately).*
 
 1. **Scenario A — Passive `50.0-Ohm` Advanced Coaxial Baseline (Recommended Primary POC):**
