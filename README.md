@@ -79,7 +79,15 @@ The objective of **Case Study #5** is to design and evaluate a **50.0-Ohm-matche
 
 ---
 
-## 5. Author, Gemini Support & Contribution
+## 5. Model Assumptions & Limitations
+
+- **Analytical / Surrogate POC Scope:** Simulation outputs in `simulations/` are first-order analytical and surrogate models evaluated in Python/Google Colab to explore design trade-offs rapidly—not 3D full-wave electromagnetic solvers (such as HFSS or COMSOL) or measured cryogenic hardware data.
+- **Physical vs. Proxy Metrics:** Characteristic impedance ($Z_0$), radius ratio ($b/a$), and outer diameter (`Outer_Dia_mm`) are geometric/transmission-line relations, whereas `Passive_Xtalk_dB`, `MXC_Cond_uW_line`, and `shield_eff_db` represent modeled POC indicators/proxies bounded by simulation caps (such as `-95.0 dB` in the unconstrained/drift scripts).
+- **What Remains Outside the Cable Model:** Real-world cryogenic systems also depend on connector/launch transitions, package or cavity modes, on-chip coupling, mechanical bend/thermal-cycling stresses, vacuum/material compatibility, and multi-stage scaling—tracked in `notes/hardware_validation_checklist.md`.
+
+---
+
+## 6. Author, Gemini Support & Contribution
 
 - **Lead Author & Principal Investigator:** **Abhishek Singh** — Conceived and directed Case Study #5, defined the `50.0-Ohm` passive coaxial mandate and material/mitigation hypotheses, reviewed and challenged simulation assumptions and modeling deviations, and authored the research study.
   - ORCID: https://orcid.org/0009-0004-6913-096X
