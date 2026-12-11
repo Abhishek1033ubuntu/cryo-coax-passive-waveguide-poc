@@ -97,3 +97,12 @@ The objective of **Case Study #5** is to design and evaluate a **50.0-Ohm-matche
 - **Collaborative AI Support:** **Team Gemini AI** — Assisted with structuring Python/Google Colab simulation scripts, parameter sweeps and sensitivity checks, separating crosstalk domain metrics, and organizing technical documentation and repository drafts under Abhishek Singh's direction.
 
 **Copyright (c) 2026 Abhishek Singh.** All rights reserved.
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
