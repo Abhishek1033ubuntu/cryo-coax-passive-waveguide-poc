@@ -22,6 +22,9 @@
 
 In cryogenic quantum computing and low-noise microwave instrumentation, signal lines and thermal/cooling paths span multiple temperature stages from **300 K** down to cryogenic operating regimes (such as **4 K** and mixing-chamber **~10–20 mK** stages). Across the **4–18 GHz** microwave control and readout band, engineering teams must deliver high-fidelity microwave signals without excess thermal load, impedance reflections, or channel-to-channel **crosstalk** that degrades signal integrity and quantum state fidelity.
 
+![50.0-Ohm Passive Coaxial Waveguide Cross-Section](assets/fig1_50ohm_passive_coax_cross_section.png)
+*Figure 1: Conceptual cross-section of the 50.0-Ohm passive coaxial waveguide (4–18 GHz) showing inner conductor core, low-permittivity dielectric layer, and high-coverage foil-braid outer shield (`Adv_Graded_FoilBraid_99`). Illustrative POC schematic; exact dimensions vary by dielectric choice and target impedance.*
+
 The objective of **Case Study #5** is to design and evaluate a **50.0-Ohm-matched, passive-only advanced-material coaxial microwave waveguide** that:
 - Transports incoming microwave (`MW`) signals with low attenuation and minimal reflection across **4–18 GHz**.
 - Suppresses radial electromagnetic field leakage and crosstalk passively—without relying on fragile active phase-cancellation loops or adding unnecessary complexity at cold stages.
@@ -45,6 +48,9 @@ The objective of **Case Study #5** is to design and evaluate a **50.0-Ohm-matche
 ---
 
 ## 3. Three Possible Outcome & Challenge Mitigation Scenarios
+
+![Cryogenic Microwave Signal Architectures Comparison](assets/fig2_cryo_signal_architectures_comparison.png)
+*Figure 2: Architectural comparison across temperature stages contrasting the passive 50.0-Ohm coaxial baseline (zero active phase-drift loop), an active RF mesh neutralizer (sensitive to phase/delay drift), and an optical link with a 4 K O/E co-processor (where optical fiber EM crosstalk is N/A and post-O/E electrical/co-processor noise is tracked separately).*
 
 1. **Scenario A — Passive `50.0-Ohm` Advanced Coaxial Baseline (Recommended Primary POC):**
    - *Configuration:* High-coverage graded shield (`Adv_Graded_FoilBraid_99`), graded low-loss conductor/boundary (`Graded_Cu_TaN_Ag_Au`), low-permittivity dielectric (`eps_r ~ 1.35–1.85`), fast passive discharge (`tau_dis_ns ~ 0.15–0.25 ns`), exact `50.0-Ohm` geometry, and active neutralizer **OFF**.
