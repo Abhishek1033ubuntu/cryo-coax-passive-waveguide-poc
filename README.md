@@ -5,7 +5,8 @@
 [![Status](https://img.shields.io/badge/Status-Simulated%20POC-blue)](#)
 [![Band](https://img.shields.io/badge/RF%20Band-4--18%20GHz-informational)](#)
 [![Impedance](https://img.shields.io/badge/Impedance-50.0%20%CE%A9-success)](#)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25099624-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.25099624)  
 
 
 **Author:** Abhishek Singh  
