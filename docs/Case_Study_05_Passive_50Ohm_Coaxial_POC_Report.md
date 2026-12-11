@@ -35,6 +35,11 @@ Key conclusions from this study:
 
 ---
 
+![50.0-Ohm Passive Coaxial Waveguide Cross-Section](assets/fig1_50ohm_passive_coax_cross_section.png)
+*Figure 1: Conceptual cross-section of the 50.0-Ohm passive coaxial waveguide (4–18 GHz) showing inner conductor core, low-permittivity dielectric layer, and high-coverage foil-braid outer shield (`Adv_Graded_FoilBraid_99`). Illustrative POC schematic; exact dimensions vary by dielectric choice and target impedance.*
+
+---
+
 ## 3. Simulation Results: 50.0-Ohm Enforced Passive Coaxial POC (4–18 GHz)
 
 ### 3.1 Candidate Comparison Across 4–18 GHz (`eps_r = 1.85`, `tau_dis_ns = 0.25 ns`, `Z0 = 50.0 Ohm`)
@@ -77,6 +82,10 @@ Key conclusions from this study:
 
 ---
 
+![Cryogenic Microwave Signal Architectures Comparison](assets/fig2_cryo_signal_architectures_comparison.png)
+*Figure 2: Architectural comparison across temperature stages contrasting the passive 50.0-Ohm coaxial baseline (zero active phase-drift loop), an active RF mesh neutralizer (sensitive to phase/delay drift), and an optical link with a 4 K O/E co-processor (where optical fiber EM crosstalk is N/A and post-O/E electrical/co-processor noise is tracked separately).*
+
+---
 ## 4. Intellectual Property & References Policy
 
 Literature references supporting this research-based simulated POC are intentionally withheld from public repository text for intellectual property protection and are maintained in `References.md` to be provided extensively on a request basis.
