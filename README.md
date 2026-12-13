@@ -96,7 +96,7 @@ The objective of **Case Study #5** is to design and evaluate a **50.0-Ohm-matche
   - Emails: `abhishek1033@gmail.com` | `abhishek.s@live.in`
 - **Collaborative AI Support:** **Team Gemini AI** — Assisted with structuring Python/Google Colab simulation scripts, parameter sweeps and sensitivity checks, separating crosstalk domain metrics, and organizing technical documentation and repository drafts under Abhishek Singh's direction.
 
-**Copyright (c) 2026 Abhishek Singh.** All rights reserved.
+**Copyright (c) 2026 Abhishek Singh. | UIDAI: 9414 9122 9013** All rights reserved.
 
 ---
 
